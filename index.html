@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rahmat Putra Bulcin - Full-Stack Developer & AI-Enhanced Solutions Builder. 6+ years of experience in Laravel, React, Flutter, and modern web technologies.">
+    <meta name="keywords" content="Full-Stack Developer, Laravel, React, Flutter, AI Integration, Web Development, Mobile Development">
+    <meta name="author" content="Rahmat Putra Bulcin">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Rahmat Putra Bulcin - Full-Stack Developer">
+    <meta property="og:description" content="Full-Stack Developer & AI-Enhanced Solutions Builder with 6+ years of experience">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rahmatputrabulcin.github.io/rahmatputra">
+    
+    <title>Rahmat Putra Bulcin - Full-Stack Developer & AI Solutions Builder</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top glassmorphism-nav" id="navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#home">
+                <span class="text-gradient">RPB</span>
+            </a>
+            
+            <!-- Dark/Light Mode Toggle -->
+            <div class="theme-toggle d-lg-none me-3">
+                <button class="btn btn-outline-primary btn-sm" id="themeToggleMobile">
+                    <i class="fas fa-moon" id="themeIconMobile"></i>
+                </button>
+            </div>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timeline">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                
+                <!-- Desktop Theme Toggle -->
+                <div class="theme-toggle d-none d-lg-block">
+                    <button class="btn btn-outline-primary btn-sm" id="themeToggle">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center min-vh-100">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <div class="hero-content">
+                        <p class="greeting text-muted mb-2">Hello, I'm</p>
+                        <h1 class="hero-title display-3 fw-bold mb-3">
+                            <span class="text-gradient">RAHMAT PUTRA</span><br>
+                            <span class="text-gradient">BULCIN</span>
+                        </h1>
+                        <h2 class="hero-subtitle h4 mb-3">
+                            <span id="typingText"></span>
+                        </h2>
+                        <p class="hero-description text-muted mb-4">
+                            Crafting modern web & mobile experiences with 
+                            <span class="fw-semibold text-primary">Laravel • React • Flutter • AI Integration</span>
+                        </p>
+                        
+                        <div class="hero-buttons d-flex flex-wrap gap-3">
+                            <a href="#contact" class="btn btn-primary btn-lg px-4 py-3">
+                                <i class="fas fa-download me-2"></i>Download CV
+                            </a>
+                            <a href="#projects" class="btn btn-outline-primary btn-lg px-4 py-3">
+                                <i class="fas fa-eye me-2"></i>View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-outline-secondary btn-lg px-4 py-3">
+                                <i class="fas fa-envelope me-2"></i>Contact
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0">
+                    <div class="hero-image-container text-center">
+                        <div class="hero-image glassmorphism-frame">
+                            <div class="profile-placeholder">
+                                <i class="fas fa-user fa-8x text-muted"></i>
+                                <p class="mt-3 text-muted">Professional Photo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="scroll-indicator">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">
+                            <span class="text-gradient">About Me</span>
+                        </h2>
+                        <p class="section-subtitle text-muted">Get to know me better</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="about-content">
+                        <h3 class="h4 fw-bold mb-4">Professional Bio</h3>
+                        <p class="text-muted mb-4">
+                            With over <strong>6+ years of experience</strong> in full-stack development, I specialize in creating 
+                            robust web and mobile applications that drive business growth. My expertise spans across modern 
+                            frameworks including Laravel, React, and Flutter, with a keen focus on AI integration and 
+                            performance optimization.
+                        </p>
+                        
+                        <h4 class="h5 fw-bold mb-3">Mission Statement</h4>
+                        <p class="text-muted mb-4">
+                            To bridge the gap between innovative technology and practical business solutions, delivering 
+                            exceptional user experiences through clean, scalable, and maintainable code. I'm passionate 
+                            about staying at the forefront of technology trends and implementing AI-enhanced solutions 
+                            that solve real-world problems.
+                        </p>
+                        
+                        <div class="focus-areas">
+                            <h4 class="h5 fw-bold mb-3">Key Focus Areas</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>Full-Stack Web Development</li>
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>Mobile App Development</li>
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>API Design & Development</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>AI Integration & Automation</li>
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>Database Architecture</li>
+                                        <li class="mb-2"><i class="fas fa-check text-primary me-2"></i>Cloud Solutions & DevOps</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="stats-cards">
+                        <div class="stat-card glassmorphism mb-4">
+                            <div class="stat-icon">
+                                <i class="fas fa-code text-primary"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-number">6+</h3>
+                                <p class="stat-label">Years Experience</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card glassmorphism mb-4">
+                            <div class="stat-icon">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-number">ID</h3>
+                                <p class="stat-label">Indonesia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card glassmorphism">
+                            <div class="stat-icon">
+                                <i class="fas fa-robot text-primary"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 class="stat-number">AI</h3>
+                                <p class="stat-label">Tech Focus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Career Timeline -->
+    <section id="timeline" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">
+                            <span class="text-gradient">Career Journey</span>
+                        </h2>
+                        <p class="section-subtitle text-muted">Interactive timeline of my professional growth</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Timeline Navigation -->
+            <div class="timeline-container">
+                <div class="timeline-nav-wrapper">
+                    <div class="timeline-nav glassmorphism">
+                        <div class="timeline-progress" id="timelineProgress"></div>
+                        <div class="timeline-years">
+                            <div class="timeline-year active" data-year="2019">2019</div>
+                            <div class="timeline-year" data-year="2020">2020</div>
+                            <div class="timeline-year" data-year="2021">2021</div>
+                            <div class="timeline-year" data-year="2022">2022</div>
+                            <div class="timeline-year" data-year="2023">2023</div>
+                            <div class="timeline-year" data-year="2024">2024</div>
+                            <div class="timeline-year" data-year="2025">2025</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Auto-play Controls -->
+                <div class="timeline-controls text-center mt-4 mb-5">
+                    <button class="btn btn-outline-primary me-3" id="timelinePlayPause">
+                        <i class="fas fa-play" id="playPauseIcon"></i> Auto-play
+                    </button>
+                    <span class="text-muted">Swipe or click years to navigate</span>
+                </div>
+                
+                <!-- Career Cards -->
+                <div class="career-cards-container">
+                    <div class="career-card glassmorphism active" data-year="2019">
+                        <div class="career-header">
+                            <h3 class="career-title">Junior Developer</h3>
+                            <span class="career-period">2019-2020</span>
+                        </div>
+                        <div class="career-company">
+                            <i class="fas fa-building text-primary me-2"></i>
+                            PT. Startup Indonesia
+                        </div>
+                        <div class="career-description">
+                            Started my journey in web development, focusing on backend development and database design. 
+                            Built foundational skills in server-side programming and database optimization.
+                        </div>
+                        <div class="career-tech">
+                            <span class="tech-tag">CodeIgniter</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">jQuery</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                    </div>
+                    
+                    <div class="career-card glassmorphism" data-year="2021">
+                        <div class="career-header">
+                            <h3 class="career-title">Full-Stack Developer</h3>
+                            <span class="career-period">2021-2022</span>
+                        </div>
+                        <div class="career-company">
+                            <i class="fas fa-building text-primary me-2"></i>
+                            PT. Digital Solutions
+                        </div>
+                        <div class="career-description">
+                            Expanded expertise to full-stack development, working on complex web applications and 
+                            RESTful APIs. Led frontend modernization initiatives and implemented responsive designs.
+                        </div>
+                        <div class="career-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">React JS</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                    
+                    <div class="career-card glassmorphism" data-year="2023">
+                        <div class="career-header">
+                            <h3 class="career-title">Senior Developer</h3>
+                            <span class="career-period">2023-2025</span>
+                        </div>
+                        <div class="career-company">
+                            <i class="fas fa-building text-primary me-2"></i>
+                            PT. Tech Corporation
+                        </div>
+                        <div class="career-description">
+                            Currently leading development teams and architecting scalable solutions. Specializing in 
+                            mobile app development, AI integration, and cloud deployment strategies.
+                        </div>
+                        <div class="career-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Yii2</span>
+                            <span class="tech-tag">MariaDB</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">
+                            <span class="text-gradient">Technical Skills</span>
+                        </h2>
+                        <p class="section-subtitle text-muted">Technologies I work with</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Backend Frameworks -->
+                <div class="col-lg-6 mb-4">
+                    <div class="skill-category glassmorphism h-100">
+                        <div class="skill-category-header">
+                            <i class="fas fa-server text-primary me-3"></i>
+                            <h3 class="h5 fw-bold mb-4">Backend Frameworks</h3>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Laravel 11</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">CodeIgniter 4</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Yii2</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Frontend Development -->
+                <div class="col-lg-6 mb-4">
+                    <div class="skill-category glassmorphism h-100">
+                        <div class="skill-category-header">
+                            <i class="fas fa-laptop-code text-primary me-3"></i>
+                            <h3 class="h5 fw-bold mb-4">Frontend Development</h3>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">React 18+</span>
+                                <span class="skill-level">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">HTML5/CSS3</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Bootstrap</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mobile Development -->
+                <div class="col-lg-6 mb-4">
+                    <div class="skill-category glassmorphism h-100">
+                        <div class="skill-category-header">
+                            <i class="fas fa-mobile-alt text-primary me-3"></i>
+                            <h3 class="h5 fw-bold mb-4">Mobile Development</h3>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Flutter 3.x</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Dart</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Firebase</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Databases & Modern Tech -->
+                <div class="col-lg-6 mb-4">
+                    <div class="skill-category glassmorphism h-100">
+                        <div class="skill-category-header">
+                            <i class="fas fa-database text-primary me-3"></i>
+                            <h3 class="h5 fw-bold mb-4">Databases & Modern Tech</h3>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">PostgreSQL</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item mb-4">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">Docker</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header d-flex justify-content-between mb-2">
+                                <span class="skill-name">AWS</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Portfolio -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">
+                            <span class="text-gradient">Featured Projects</span>
+                        </h2>
+                        <p class="section-subtitle text-muted">Some of my recent work</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bento Grid Layout -->
+            <div class="projects-grid">
+                <!-- E-Commerce App -->
+                <div class="project-card glassmorphism large">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-shopping-cart fa-3x text-primary"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary btn-sm me-2">
+                                    <i class="fab fa-github me-1"></i>GitHub
+                                </a>
+                                <a href="#" class="btn btn-outline-light btn-sm">
+                                    <i class="fas fa-external-link-alt me-1"></i>Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title h5 fw-bold">E-Commerce App</h3>
+                        <p class="project-description text-muted">
+                            Full-featured e-commerce mobile application with real-time inventory, 
+                            payment integration, and admin dashboard.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Admin Dashboard -->
+                <div class="project-card glassmorphism medium">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line fa-3x text-primary"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary btn-sm me-2">
+                                    <i class="fab fa-github me-1"></i>GitHub
+                                </a>
+                                <a href="#" class="btn btn-outline-light btn-sm">
+                                    <i class="fas fa-external-link-alt me-1"></i>Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title h5 fw-bold">Admin Dashboard</h3>
+                        <p class="project-description text-muted">
+                            Modern responsive dashboard with analytics and data visualization.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">CodeIgniter</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CRM System -->
+                <div class="project-card glassmorphism medium">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-users fa-3x text-primary"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary btn-sm me-2">
+                                    <i class="fab fa-github me-1"></i>GitHub
+                                </a>
+                                <a href="#" class="btn btn-outline-light btn-sm">
+                                    <i class="fas fa-external-link-alt me-1"></i>Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title h5 fw-bold">CRM System</h3>
+                        <p class="project-description text-muted">
+                            Customer relationship management system with lead tracking and automation.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Yii2</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- API Service -->
+                <div class="project-card glassmorphism small">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-code fa-3x text-primary"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-primary btn-sm me-2">
+                                    <i class="fab fa-github me-1"></i>GitHub
+                                </a>
+                                <a href="#" class="btn btn-outline-light btn-sm">
+                                    <i class="fas fa-external-link-alt me-1"></i>Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title h5 fw-bold">API Service</h3>
+                        <p class="project-description text-muted">
+                            RESTful API with Docker containerization.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">
+                            <span class="text-gradient">Get In Touch</span>
+                        </h2>
+                        <p class="section-subtitle text-muted">Let's discuss your next project</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row align-items-start">
+                <div class="col-lg-8">
+                    <div class="contact-form glassmorphism">
+                        <form id="contactForm" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                    <div class="invalid-feedback">
+                                        Please provide your full name.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="invalid-feedback">
+                                        Please provide a valid email address.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="project" class="form-label">Project Type</label>
+                                    <select class="form-select" id="project" name="project">
+                                        <option value="">Select project type</option>
+                                        <option value="web-development">Web Development</option>
+                                        <option value="mobile-app">Mobile App</option>
+                                        <option value="api-development">API Development</option>
+                                        <option value="consultation">Consultation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="budget" class="form-label">Budget Range</label>
+                                    <select class="form-select" id="budget" name="budget">
+                                        <option value="">Select budget range</option>
+                                        <option value="under-5k">Under $5,000</option>
+                                        <option value="5k-10k">$5,000 - $10,000</option>
+                                        <option value="10k-25k">$10,000 - $25,000</option>
+                                        <option value="25k-plus">$25,000+</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" name="message" rows="5" 
+                                    placeholder="Tell me about your project..." required></textarea>
+                                <div class="invalid-feedback">
+                                    Please provide a message.
+                                </div>
+                            </div>
+                            
+                            <div class="text-end">
+                                <button type="submit" class="btn btn-primary btn-lg px-4 py-3">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </form>
+                        
+                        <div id="formSuccess" class="alert alert-success mt-3 d-none">
+                            <i class="fas fa-check-circle me-2"></i>
+                            Thank you for your message! I'll get back to you soon.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="contact-info">
+                        <div class="contact-card glassmorphism mb-4">
+                            <div class="contact-item d-flex align-items-center">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope text-primary"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5 class="mb-1">Email</h5>
+                                    <p class="text-muted mb-0">rahmatputra@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card glassmorphism mb-4">
+                            <div class="contact-item d-flex align-items-center">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt text-primary"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5 class="mb-1">Location</h5>
+                                    <p class="text-muted mb-0">Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h5 class="mb-3">Connect With Me</h5>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="social-link glassmorphism">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="social-link glassmorphism">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="social-link glassmorphism">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="#" class="social-link glassmorphism">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-dark text-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Rahmat Putra Bulcin. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Built with <i class="fas fa-heart text-danger"></i> using HTML, CSS, Bootstrap & JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
